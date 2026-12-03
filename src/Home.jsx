@@ -24,11 +24,11 @@ const [ modal, setModal] = useState(false)
       url: "https://hfeletronico.pages.dev"
     },
     {
-    name: "Código Qr",
-    description: "Desenvolvimento de uma aplicação móvel Android para pesquisa e reserva de hotéis em Angola. Permite aos utilizadores explorar opções de alojamento e encontrar estabelecimentos de acordo com as suas necessidades, facilitando o acesso aos serviços de hospedagem em todo o território nacional.",
+    name: "Reserva de Hotéis - Angola",
+    description: "Desenvolvimento da interface de uma aplicação móvel Android para pesquisa e reserva de hotéis em Angola. O projecto apresenta uma proposta visual que permite explorar opções de alojamento e consultar informações sobre estabelecimento hoteleiros em território nacional.",
       foto: hotel,
-      tecnologia: "Jectpack compose(Kotlin) - Aa3",
-      url: "github.com"
+      tecnologia: "Jectpack compose(Kotlin)",
+      url: "https://github.com/casimirofranque3-Dev/Hotel-Angola/tree/main"
     }
   ]
   
